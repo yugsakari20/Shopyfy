@@ -1,0 +1,27 @@
+{
+  "name": "shofy",
+  "version": "1.0.0",
+  "description": "A modern, responsive, and scalable full-stack e-commerce application built with the **MERN Stack (MongoDB, Express.js, React.js, Node.js)**. This project features user authentication, admin dashboard, product management, and a seamless shopping experience.",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd Backend && npm install && cd ../Frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd Backend && nodemon ./src/index.js",
+    "client": "cd Frontend && npm run dev",
+    "start": "npm run install-all && npm run dev && npm run server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankitpativala1405/Shofy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ankitpativala1405/Shofy/issues"
+  },
+  "homepage": "https://github.com/ankitpativala1405/Shofy#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

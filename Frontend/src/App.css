@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/* Add your global styles here */
+
+/* Custom animations for slider */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes moveStripes {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 40px 0;
+  }
+}
+
+/* Animation classes */
+.animate-fade-in {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-fade-in-delay {
+  animation: fadeInUp 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.bgskywhite {
+  background: radial-gradient(95.56% 95.56% at 50% 50%, #fff 0, #bddeff);
+}
+
+.animate-fade-in-delay-2 {
+  animation: fadeInUp 0.8s ease-out 0.4s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-delay-3 {
+  animation: fadeInUp 0.8s ease-out 0.6s forwards;
+  opacity: 0;
+}
+
+.animate-scale-in {
+  animation: fadeInScale 1s ease-out forwards;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.animate-slide-right {
+  animation: slideInRight 0.8s ease-out forwards;
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet-active {
+  background-color: white !important;
+  transform: scale(1.25);
+}
+
+.swiper-scrollbar-drag {
+  background-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Enhanced hover effects */
+.tp-slider-content {
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tp-slider-item {
+  transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.duration1000 {
+  transition: all;
+  transition-duration: 800ms;
+}
+
+.duration500 {
+  transition: all;
+  transition-duration: 500ms;
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+
+@media (max-width: 374px) {
+  .quantity-remove-stack {
+    flex-direction: column !important;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+

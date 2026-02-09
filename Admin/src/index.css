@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+.inputtype {
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #d4d4d4;
+  background-color: #fff;
+  border-radius: 0;
+  display: inline-block;
+  vertical-align: middle;
+  position: relative;
+  cursor: pointer;
+}
+
+.inputtype:checked {
+  background-color: #2b7fff;
+  border-color: #2b7fff;
+}
+
+.inputtype:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 6px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}

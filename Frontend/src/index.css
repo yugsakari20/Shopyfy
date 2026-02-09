@@ -1,0 +1,74 @@
+@import "tailwindcss";
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+
+@keyframes moveStripes {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 40px 0;
+  }
+}
+
+.inputtype {
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #d4d4d4;
+  background-color: #fff;
+  border-radius: 0;
+  display: inline-block;
+  vertical-align: middle;
+  position: relative;
+  cursor: pointer;
+}
+
+.inputtype:checked {
+  background-color: #2b7fff;
+  border-color: #2b7fff;
+}
+
+.inputtype:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 6px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.range-slider .range-slider__thumb {
+  position: absolute !important;
+  z-index: 3 !important;
+  top: 50% !important;
+  width: 10px !important;
+  height: 20px !important;
+  transform: translate(-50%, -50%) !important;
+  border-radius: 0 !important;
+  background: #2b7fff !important;
+}
+
+.range-slider .range-slider__range {
+  background: #2b7fff !important;
+
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.swiper-slide{
+  height: fit-content !important;
+}
